@@ -1,0 +1,114 @@
+Общие стили
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+.page {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* Заголовок и описание */
+h1 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.description {
+  text-align: center;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+/* Блок статистики */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.stat-card {
+  background: white;
+  padding: 15px 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.stat-label {
+  font-size: 14px;
+  color: #666;
+}
+
+.stat-value {
+  font-size: 24px;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+/* Списки */
+.lists {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.list-block {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.list-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+/* Карточка студента */
+.students {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.student-card {
+  background: #fafafa;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #e5e5e5;
+}
+
+.student-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 16px;
+}
+
+.student-name {
+  font-weight: bold;
+}
+
+.student-gpa {
+  color: #0a7c41;
+  font-weight: bold;
+}
+
+/* Курсы студента */
+.course-list {
+  margin-top: 10px;
+  margin-left: 15px;
+  color: #555;
+  font-size: 14px;
+}
+
+.course-item {
+  list-style-type: "• ";
+  margin: 2px 0;
+}
